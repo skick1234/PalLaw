@@ -42,7 +42,3 @@ Use the Bun version pinned in `package.json`. The Pages workflow installs depend
 The Pages workflow uses `tools/stamp-site-cache.mjs` to update CSS and JavaScript cache keys during publication.
 
 Automated checks do not replace native browser, responsive, download, shared-script, or interactive-map verification. Complete [`docs/PALLAW_MANUAL_CHECKLIST.md`](docs/PALLAW_MANUAL_CHECKLIST.md) before publishing a frontend change.
-
-## Transfer a saved draft
-
-If you used Studio at its previous address, export your saved draft there as `PalLaw.json`, then import it at the new address. Browser storage does not transfer between addresses.
